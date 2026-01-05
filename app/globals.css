@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-brand-red: #a10a0a;
+  --color-brand-dark: #0a0a0a; /* Mai închis pentru contrast futuristic */
+  --color-brand-gray: #1f1f1f;
+  
+  --animate-float: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
