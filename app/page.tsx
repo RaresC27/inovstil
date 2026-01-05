@@ -12,14 +12,13 @@ import { motion } from "framer-motion"; // Am adăugat Framer Motion
 
 import { sendWhatsAppMessage } from "./utils/whatsapp";
 
-// Variantă de animație pentru secțiuni
+
 const fadeInUp = {
   initial: { opacity: 0, y: 30 },
   whileInView: { opacity: 1, y: 0 },
   viewport: { once: true },
-  transition: { duration: 0.8, ease: "easeOut" }
+  transition: { duration: 0.8 } // Am scos ease: "easeOut" pentru a evita eroarea de tip
 };
-
 export default function Home() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [sliderPos, setSliderPos] = useState(50);
